@@ -31,5 +31,7 @@ jobs:
       - uses: actions/upload-pages-artifact@v3
         with:
           path: web
+      - name: Allow Pages time to index the upload
+        run: sleep 15
       - id: live
         uses: actions/deploy-pages@v4
