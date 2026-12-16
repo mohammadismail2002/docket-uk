@@ -1,0 +1,336 @@
+{
+ "time": "2026-12-16T14:19:53.969694+00:00",
+ "failed": [],
+ "total": 33,
+ "ok": {
+  "capitalontap": "2026-12-16T14:19:53.969694+00:00",
+  "monzo": "2026-12-16T14:19:53.969694+00:00",
+  "ripple": "2026-12-16T14:19:53.969694+00:00",
+  "adyen": "2026-12-16T14:19:53.969694+00:00",
+  "coinbase": "2026-12-16T14:19:53.969694+00:00",
+  "gocardless": "2026-12-16T14:19:53.969694+00:00",
+  "deliveroo": "2026-12-16T14:19:53.969694+00:00",
+  "blockchain": "2026-12-16T14:19:53.969694+00:00",
+  "tide": "2026-12-16T14:19:53.969694+00:00",
+  "rocketlawyer": "2026-12-16T14:19:53.969694+00:00",
+  "transfergo": "2026-12-16T14:19:53.969694+00:00",
+  "stripe": "2026-12-16T14:19:53.969694+00:00",
+  "CliffordChance": "2026-12-16T14:19:53.969694+00:00",
+  "LegalAndGeneral": "2026-12-16T14:19:53.969694+00:00",
+  "Wise": "2026-12-16T14:19:53.969694+00:00",
+  "lawhive": "2026-12-16T14:19:53.969694+00:00",
+  "harvey": "2026-12-16T14:19:53.969694+00:00",
+  "legora": "2026-12-16T14:19:53.969694+00:00",
+  "alphasights": "2026-12-16T14:19:53.969694+00:00",
+  "zopa": "2026-12-16T14:19:53.969694+00:00",
+  "legalvision": "2026-12-16T14:19:53.969694+00:00",
+  "kody": "2026-12-16T14:19:53.969694+00:00",
+  "starling-bank": "2026-12-16T14:19:53.969694+00:00",
+  "moneybox": "2026-12-16T14:19:53.969694+00:00",
+  "juro": "2026-12-16T14:19:53.969694+00:00",
+  "wordsmith": "2026-12-16T14:19:53.969694+00:00",
+  "marshmallow": "2026-12-16T14:19:53.969694+00:00",
+  "checkout.com": "2026-12-16T14:19:53.969694+00:00",
+  "oaknorth": "2026-12-16T14:19:53.969694+00:00",
+  "truelayer": "2026-12-16T14:19:53.969694+00:00",
+  "griffin": "2026-12-16T14:19:53.969694+00:00",
+  "clearbank": "2026-12-16T14:19:53.969694+00:00",
+  "9fin": "2026-12-16T14:19:53.969694+00:00"
+ },
+ "jobs": [
+  {
+   "title": "Financial Crime Specialist - Transaction Monitoring",
+   "company": "zopa",
+   "location": "London",
+   "url": "https://jobs.lever.co/zopa/8b7e0769-893f-4abb-9120-bd7bf449000d",
+   "group": 2,
+   "hits": [
+    "Case management",
+    "Research",
+    "Customer service",
+    "Communication",
+    "Administration"
+   ],
+   "flags": [
+    "Check certification or further study"
+   ],
+   "level": 6,
+   "end": "",
+   "seen": "2026-12-16T14:18:39.076715+00:00"
+  },
+  {
+   "title": "Graduate Compliance Associate",
+   "company": "alphasights",
+   "location": "London",
+   "url": "https://www.alphasights.com/careers/open-roles?gh_jid=7092776",
+   "group": 2,
+   "hits": [
+    "Communication",
+    "Data"
+   ],
+   "flags": [],
+   "level": 20,
+   "end": "",
+   "seen": "2026-12-16T14:15:36.193397+00:00"
+  },
+  {
+   "title": "Research Compliance Associate, 2027",
+   "company": "alphasights",
+   "location": "London",
+   "url": "https://www.alphasights.com/careers/open-roles?gh_jid=8494139",
+   "group": 2,
+   "hits": [
+    "Drafting",
+    "Research",
+    "Communication",
+    "Administration",
+    "Data"
+   ],
+   "flags": [
+    "Check maximum experience"
+   ],
+   "level": 6,
+   "end": "",
+   "seen": "2026-12-16T14:15:36.193397+00:00"
+  },
+  {
+   "title": "Complaints Analyst III",
+   "company": "coinbase",
+   "location": "London, UK",
+   "url": "https://www.coinbase.com/careers/positions/8289787?gh_jid=8289787",
+   "group": 2,
+   "hits": [
+    "Drafting",
+    "Customer service",
+    "Communication",
+    "Administration",
+    "Data"
+   ],
+   "flags": [],
+   "level": 20,
+   "end": "",
+   "seen": "2026-12-16T14:15:05.721890+00:00"
+  },
+  {
+   "title": "Compliance, International Investigations Associate",
+   "company": "coinbase",
+   "location": "Remote - UK",
+   "url": "https://www.coinbase.com/careers/positions/8224726?gh_jid=8224726",
+   "group": 2,
+   "hits": [
+    "Case management",
+    "Research",
+    "Customer service",
+    "Data"
+   ],
+   "flags": [
+    "Check 2+ years\u2019 experience"
+   ],
+   "level": 6,
+   "end": "",
+   "seen": "2026-12-16T14:15:05.721890+00:00"
+  },
+  {
+   "title": "IT Support Engineer",
+   "company": "coinbase",
+   "location": "London, UK",
+   "url": "https://www.coinbase.com/careers/positions/8350017?gh_jid=8350017",
+   "group": 3,
+   "hits": [
+    "Research",
+    "Administration",
+    "Data",
+    "Technical support"
+   ],
+   "flags": [
+    "Check 2+ years\u2019 experience"
+   ],
+   "level": 6,
+   "end": "",
+   "seen": "2026-12-16T14:15:05.721890+00:00"
+  },
+  {
+   "title": "Specialist, Global KYC & Due Diligence",
+   "company": "ripple",
+   "location": "London, UK",
+   "url": "https://ripple.com/careers/all-jobs/job/8220967?gh_jid=8220967",
+   "group": 2,
+   "hits": [
+    "Research",
+    "Customer service",
+    "Communication",
+    "Data"
+   ],
+   "flags": [
+    "Check 2+ years\u2019 experience",
+    "Check certification or further study"
+   ],
+   "level": 6,
+   "end": "",
+   "seen": "2026-12-16T14:15:05.721890+00:00"
+  },
+  {
+   "title": "Financial Crime Compliance Specialist (Advisory)",
+   "company": "capitalontap",
+   "location": "London",
+   "url": "https://job-boards.greenhouse.io/capitalontap/jobs/8870821002",
+   "group": 2,
+   "hits": [
+    "Case management",
+    "Drafting",
+    "Research",
+    "Customer service",
+    "Communication",
+    "Law"
+   ],
+   "flags": [
+    "Check 2+ years\u2019 experience"
+   ],
+   "level": 6,
+   "end": "",
+   "seen": "2026-12-16T14:15:05.721890+00:00"
+  },
+  {
+   "title": "Legal Engineer, EMEA",
+   "company": "harvey",
+   "location": "London \u00b7 Remote",
+   "url": "https://jobs.ashbyhq.com/harvey/4154ddf4-99e3-4863-9509-826a6faddeea",
+   "group": 3,
+   "hits": [
+    "Drafting",
+    "Research",
+    "Customer service",
+    "Communication",
+    "Data"
+   ],
+   "flags": [
+    "Check professional qualification"
+   ],
+   "level": 6,
+   "end": "",
+   "seen": "2026-12-16T14:15:16.323161+00:00"
+  },
+  {
+   "title": "Legal Engineer, Product Specialist",
+   "company": "harvey",
+   "location": "London \u00b7 Remote",
+   "url": "https://jobs.ashbyhq.com/harvey/ec9e2cd5-af31-4f9c-8b12-d2088a83753a",
+   "group": 3,
+   "hits": [
+    "Customer service",
+    "Communication"
+   ],
+   "flags": [
+    "Check 2+ years\u2019 legal experience"
+   ],
+   "level": 6,
+   "end": "",
+   "seen": "2026-12-16T14:15:16.323161+00:00"
+  },
+  {
+   "title": "Legal Engineer, Custom Solutions",
+   "company": "harvey",
+   "location": "London \u00b7 Remote",
+   "url": "https://jobs.ashbyhq.com/harvey/1d279004-4491-4baa-b95c-1a3b374dc4db",
+   "group": 3,
+   "hits": [
+    "Customer service",
+    "Communication",
+    "Administration"
+   ],
+   "flags": [
+    "Check 2+ years\u2019 experience",
+    "Check professional qualification"
+   ],
+   "level": 6,
+   "end": "",
+   "seen": "2026-12-16T14:15:16.323161+00:00"
+  },
+  {
+   "title": "Legal Engineer - In-House",
+   "company": "legora",
+   "location": "London",
+   "url": "https://jobs.ashbyhq.com/legora/bf2754d3-e29f-40a9-93b3-33589ff69e9e",
+   "group": 3,
+   "hits": [
+    "Customer service"
+   ],
+   "flags": [
+    "Check professional qualification"
+   ],
+   "level": 6,
+   "end": "",
+   "seen": "2026-12-16T14:15:16.323161+00:00"
+  },
+  {
+   "title": "Legal Engineer",
+   "company": "legora",
+   "location": "London",
+   "url": "https://jobs.ashbyhq.com/legora/53f772c7-50e9-437c-8369-43735ddd9e71",
+   "group": 3,
+   "hits": [
+    "Drafting",
+    "Customer service"
+   ],
+   "flags": [
+    "Check professional qualification"
+   ],
+   "level": 6,
+   "end": "",
+   "seen": "2026-12-16T14:15:16.323161+00:00"
+  },
+  {
+   "title": "AML Investigations Executive",
+   "company": "moneybox",
+   "location": "Hybrid or Remote within the UK",
+   "url": "https://jobs.ashbyhq.com/moneybox/bbb1d40e-2a67-448f-b94d-855bddcb1d2b",
+   "group": 2,
+   "hits": [
+    "Research",
+    "Customer service",
+    "Communication",
+    "Administration",
+    "Data",
+    "Law"
+   ],
+   "flags": [],
+   "level": 13,
+   "end": "",
+   "seen": "2026-12-16T14:19:53.969694+00:00"
+  },
+  {
+   "title": "AML Investigations Executive (KYC & KYB) - 3 month FTC",
+   "company": "moneybox",
+   "location": "Hybrid or Remote within the UK",
+   "url": "https://jobs.ashbyhq.com/moneybox/00a02f98-e272-4f38-9cd7-b9dd4aae7422",
+   "group": 2,
+   "hits": [
+    "Customer service",
+    "Communication",
+    "Administration",
+    "Data",
+    "Law"
+   ],
+   "flags": [],
+   "level": 13,
+   "end": "",
+   "seen": "2026-12-16T14:19:53.969694+00:00"
+  },
+  {
+   "title": "Legal Operations Specialist",
+   "company": "checkout.com",
+   "location": "London",
+   "url": "https://jobs.ashbyhq.com/checkout.com/b8fd9bcf-c58c-47fe-8399-c8bf7edd79d5",
+   "group": 2,
+   "hits": [
+    "Communication",
+    "Administration",
+    "Data"
+   ],
+   "flags": [],
+   "level": 13,
+   "end": "",
+   "seen": "2026-12-16T14:19:53.969694+00:00"
+  }
+ ]
+}
